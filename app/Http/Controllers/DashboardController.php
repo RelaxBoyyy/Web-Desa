@@ -93,6 +93,5 @@ class DashboardController extends Controller
         return view('backend.admin.aparaturDesa.edit');
     }
     #END APARATUR DESA
-    
     #End Controller Admin Desa
 }

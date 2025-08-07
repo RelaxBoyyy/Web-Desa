@@ -1,5 +1,6 @@
 @extends('backend/layout/template')
 @section('kontenDesa')
+
 <div class="main-panel">
     <div class="content">
         <div class="container py-4">
@@ -49,4 +50,10 @@
     updateJam();
 </script>
 
+@endsection
+
+
+<!-- MAIN CONTENT -->
+	
+<!-- END CONTENT -->
 @endsection

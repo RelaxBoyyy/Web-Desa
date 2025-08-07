@@ -1,5 +1,6 @@
 @extends('backend/layout/template')
 @section('kontenDesa')
+<<<<<<< HEAD
 <div class="main-panel">
 	<div class="content">
 		<div class="page-inner">
@@ -47,3 +48,6 @@
 	</div>
 </div>
 @endsection
+=======
+@endsection
+>>>>>>> bd4ba4e69c75088fb4e788308aa0f49e07cfe90b
